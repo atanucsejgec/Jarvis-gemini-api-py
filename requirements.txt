@@ -1,0 +1,7 @@
+google-genai
+python-dotenv
+customtkinter
+edge-tts
+pygame-ce
+soundcard
+numpy
