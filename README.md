@@ -8,6 +8,7 @@
 ![Gemini](https://img.shields.io/badge/Gemini-flash--lite-8AB4F8?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![customtkinter](https://img.shields.io/badge/UI-customtkinter-1F6AA5?style=for-the-badge)
 ![Edge TTS](https://img.shields.io/badge/Voice-Edge%20TTS-69F0AE?style=for-the-badge)
+![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 **Lucky: my own JARVIS-style AI assistant in Python. It listens, talks back, remembers your chats and gets things done, all with free tools**
 
@@ -178,6 +179,12 @@ It is a drop-in for pygame (`import pygame`).
 [![Contributors](https://contrib.rocks/image?repo=atanucsejgec/Jarvis-gemini-api-py)](https://github.com/atanucsejgec/Jarvis-gemini-api-py/graphs/contributors)
 
 </div>
+
+---
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
 
 ---
 
